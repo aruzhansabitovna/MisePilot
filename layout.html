@@ -44,4 +44,4 @@ function csvReport(){let {os}=metrics(reportDays),rows=[['Order','Table','Dish',
 setInterval(()=>document.querySelectorAll('[data-clock]').forEach(e=>{let sec=Math.max(0,Math.floor((Number(e.dataset.end)||Date.now())/1000-Number(e.dataset.clock)/1000));e.textContent=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+(sec>Number(e.dataset.target)*60?' · '+t('late'):'')}),1000);
 
 render();
-</script><script src="restaurant.js"></script></body></html>
+</script><script src="restaurant.js"></script><script>function universityLink(){let n=document.getElementById('nav');if(n&&!n.querySelector('[href="university.html"]')){let a=document.createElement('a');a.className='nav';a.href='university.html';a.textContent='🎓 '+({en:'University Kitchen',tr:'Üniversite Mutfağı',ru:'Кухня университета'}[document.documentElement.lang]||'University Kitchen');n.append(a)}} universityLink();new MutationObserver(universityLink).observe(document.getElementById('nav'),{childList:true});</script></body></html>
