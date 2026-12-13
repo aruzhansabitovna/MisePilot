@@ -5,3 +5,5 @@ Upload all HTML files to the root of the existing GitHub Pages repository. New J
 Recipe instructions translated into Turkish and Russian. Dish-specific Wikimedia image search links are provided; actual photographs are not bundled. Local browser demo only.
 
 40 locally stored AI-generated illustrative dish images. Interactive projected 3D restaurant layout supports rotation, pan, zoom and station focus. Local demo only; no cross-device database.
+
+Version 3.1: restored interactive restaurant layout; storage view available to head chef, manager and stock manager.
